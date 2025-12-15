@@ -13,12 +13,15 @@ from weaviate.classes.init import Auth
 from weaviate.classes.config import Property, DataType, Configure
 from weaviate.classes.query import TargetVectors, MetadataQuery, Filter
 import uuid
+from dotenv import load_dotenv
+# Load environment variables from .env file
+load_dotenv()
 
 # Set your OpenAI API key
 client = OpenAI(api_key=os.getenv("OPENAI_API_KEY"))
 # weaviate_api_key = "A6IFGm879tMitR94FWoffvNsBDeMTu8eZv8n"
 weaviate_api_key = os.getenv("API_KEY_PROGRAMMES")
-weaviate_url = "b9lajtrlqmesafaemsewpa.c0.europe-west3.gcp.weaviate.cloud"
+weaviate_url = "https://rz63ylatz2flgzxq8akcg.c0.europe-west3.gcp.weaviate.cloud"
 
 # Create client with the required grpc_port parameter
 weaviate_client = weaviate.connect_to_weaviate_cloud(

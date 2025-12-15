@@ -103,12 +103,12 @@ MASTERS_PROGRAMS = list(PROGRAM_MAPPING.keys())
 if "router" not in st.session_state:
     vector_db_configs = {
         "programme_db": {
-        "url": "b9lajtrlqmesafaemsewpa.c0.europe-west3.gcp.weaviate.cloud",
+        "url": "https://rz63ylatz2flgzxq8akcg.c0.europe-west3.gcp.weaviate.cloud",
         "api_key": st.secrets["API_KEY_PROGRAMMES"],
         "collection_name": "Chunk"
         },
         "course_db": {
-            "url": "https://8q99kzb3sloyaolqgnntg.c0.europe-west3.gcp.weaviate.cloud",
+            "url": "https://aumy7paszaic1deydyvg.c0.europe-west3.gcp.weaviate.cloud",
             "api_key": st.secrets["API_KEY_COURSES"],
             "collection_name": "Course"
         }
